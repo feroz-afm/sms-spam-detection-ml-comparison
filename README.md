@@ -248,6 +248,6 @@ Run the cells from top to bottom. The notebook was written in this order, and la
 
 ## Author
 
-<p align="center"><img src="docs/author.png" alt="Md Feroz Ahmed" width="220"></p>
+<p align="center"><img src="docs/author.png" alt="Md Feroz Ahmed" width="300"></p>
 
 **Md Feroz Ahmed**: [GitHub](https://github.com/feroz-afm) · [Kaggle](https://www.kaggle.com/mdferozahmedafm)
