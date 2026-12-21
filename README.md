@@ -26,3 +26,9 @@ Metrics on the 20% test split (1,034 messages), from the notebook's printed outp
 
 Naive Bayes and KNN have perfect precision, so they never flag a legitimate message as spam, but they miss more spam. Ensemble tree models and SVC give the best balance of both metrics.
 
+## Dataset
+
+- **UCI SMS Spam Collection** (Kaggle: `uciml/sms-spam-collection-dataset`, file `spam.csv`).
+- 5,572 raw messages. Three empty `Unnamed` columns are dropped, and 403 duplicate rows are removed, leaving **5,169 messages**.
+- Labels: `ham` (not spam) is 87.4%, `spam` is 12.6%. The data is imbalanced, so accuracy alone is not a full picture.
+
