@@ -64,3 +64,13 @@ one classifier (binary: 0 = ham, 1 = spam)
    └── XGBoost (50 estimators)
 ```
 
+## Quick start
+
+```bash
+pip install numpy pandas matplotlib seaborn wordcloud nltk scikit-learn xgboost
+python -c "import nltk; nltk.download('stopwords'); nltk.download('punkt')"
+jupyter notebook end-to-end-spam-detection.ipynb
+```
+
+Download `spam.csv` from Kaggle and update the path in the data-loading cell if needed.
+
