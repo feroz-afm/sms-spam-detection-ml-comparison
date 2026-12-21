@@ -32,3 +32,12 @@ Naive Bayes and KNN have perfect precision, so they never flag a legitimate mess
 - 5,572 raw messages. Three empty `Unnamed` columns are dropped, and 403 duplicate rows are removed, leaving **5,169 messages**.
 - Labels: `ham` (not spam) is 87.4%, `spam` is 12.6%. The data is imbalanced, so accuracy alone is not a full picture.
 
+## Methodology
+
+1. **Data checks:** load with `latin1` encoding, drop empty columns, rename to `target` and `text`, encode labels with `LabelEncoder`, check for missing values and duplicates.
+2. **EDA:** label distribution, message length in characters, words and sentences, histograms, pairplot and correlation heatmap, WordClouds and top-30 word counts for each class.
+3. **Text preprocessing:** lowercase, NLTK tokenisation, keep alphanumeric tokens, remove English stopwords and punctuation, Porter stemming.
+4. **Features:** TF-IDF with `max_features=3000`.
+5. **Split:** 80% train / 20% test with `random_state=2`.
+6. **Models:** train and score each classifier on accuracy and precision.
+
