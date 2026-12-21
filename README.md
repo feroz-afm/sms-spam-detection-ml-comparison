@@ -41,3 +41,26 @@ Naive Bayes and KNN have perfect precision, so they never flag a legitimate mess
 5. **Split:** 80% train / 20% test with `random_state=2`.
 6. **Models:** train and score each classifier on accuracy and precision.
 
+## Model architecture
+
+```
+raw SMS text
+   │  lowercase → NLTK tokenise → keep alphanumeric → remove stopwords & punctuation → Porter stem
+   ▼
+TF-IDF vectoriser (max_features = 3000)
+   │
+   ▼
+one classifier (binary: 0 = ham, 1 = spam)
+   ├── SVC (sigmoid kernel, gamma = 1.0)
+   ├── KNN (default k = 5)
+   ├── Multinomial Naive Bayes
+   ├── Decision Tree (max_depth = 5)
+   ├── Logistic Regression (liblinear, L1)
+   ├── Random Forest (50 trees)
+   ├── AdaBoost (50 estimators)
+   ├── Bagging (50 estimators)
+   ├── Extra Trees (50 trees)
+   ├── Gradient Boosting (50 estimators)
+   └── XGBoost (50 estimators)
+```
+
