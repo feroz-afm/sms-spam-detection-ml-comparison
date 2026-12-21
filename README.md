@@ -84,3 +84,14 @@ Download `spam.csv` from Kaggle and update the path in the data-loading cell if 
 - **Chart bug:** the ham word-count chart reuses the spam word list (`spam_carpos`), so it shows spam words.
 - **Summary text vs. output:** the notebook's written summary says SVC has the highest accuracy. The printed results show ETC (0.978) and RF (0.977) above SVC (0.976). The table above uses the printed numbers.
 
+## Future work
+
+- Fit the TF-IDF vectoriser on the training split only, and rerun all models.
+- Use stratified k-fold cross-validation and report mean ± standard deviation.
+- Report recall, F1 and a confusion matrix for each model.
+- Handle the 87/13 imbalance with class weights, and tune the decision threshold.
+- Fix the ham word-count chart so it uses the ham word list.
+- Test on email data (for example the Enron or SpamAssassin files listed in the notebook) to match the title.
+- Compare against a transformer model such as DistilBERT.
+- Wrap the best model in a small app that scores a pasted message.
+
