@@ -74,3 +74,13 @@ jupyter notebook end-to-end-spam-detection.ipynb
 
 Download `spam.csv` from Kaggle and update the path in the data-loading cell if needed.
 
+## Limitations
+
+- **Preprocessing leakage:** TF-IDF is fitted on all messages before the train/test split, so test-set vocabulary and IDF weights influence training. Fitting the vectoriser on the training split only would give a more honest estimate.
+- **One split, no cross-validation:** each score comes from a single random split.
+- **Only accuracy and precision are reported.** Recall, F1 and a confusion matrix would show how many spam messages each model misses.
+- **Imbalanced classes** are not handled with class weights or resampling.
+- **Dataset name:** the notebook is titled "Email Spam Detection", but the data is SMS messages.
+- **Chart bug:** the ham word-count chart reuses the spam word list (`spam_carpos`), so it shows spam words.
+- **Summary text vs. output:** the notebook's written summary says SVC has the highest accuracy. The printed results show ETC (0.978) and RF (0.977) above SVC (0.976). The table above uses the printed numbers.
+
