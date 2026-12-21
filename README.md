@@ -95,3 +95,8 @@ Download `spam.csv` from Kaggle and update the path in the data-loading cell if 
 - Compare against a transformer model such as DistilBERT.
 - Wrap the best model in a small app that scores a pasted message.
 
+## Author
+
+<p align="center"><img src="docs/author.png" alt="Md Feroz Ahmed" width="120"></p>
+
+**Md Feroz Ahmed** · [GitHub](https://github.com/feroz-afm) · [Kaggle](https://www.kaggle.com/mdferozahmedafm)
